@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Causeway check</title>
+<meta name="description" content="Live camera photos of the Woodlands and Tuas checkpoints. No ads.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#004a2c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="band top">
+<h1>Causeway check</h1>
+<div class="bar"><p id="status" role="status">Loading cameras…</p><button id="refresh">Refresh</button></div>
+</header>
+<section class="band warn" id="warn" hidden><b>Long weekend</b><p id="warnText"></p></section>
+<main class="band" id="main"></main>
+<footer class="band"><p>Photos: Land Transport Authority, through <a href="https://data.gov.sg/datasets/d_6cdb6b405b25aaaacbaf7689bcc6fae0/view">data.gov.sg</a>. This is a personal page, not an official service.</p></footer>
+<dialog id="viewer" aria-labelledby="viewerName"><img id="viewerImg" alt=""><div><b id="viewerName"></b><button id="close">Close</button></div></dialog>
+<script src="app.js"></script>
+</body></html>
